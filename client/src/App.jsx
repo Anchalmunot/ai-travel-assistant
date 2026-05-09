@@ -1,9 +1,7 @@
+import TravelForm from "./pages/TravelForm";
+
 function App() {
-  return (
-    <div>
-      <h1>AI Travel Assistant</h1>
-    </div>
-  );
+  return <TravelForm />;
 }
 
 export default App;
