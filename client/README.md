@@ -1,16 +1,42 @@
-# React + Vite
+#  TravelFlow AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+TravelFlow AI is an AI-powered travel itinerary planner that helps users generate personalized travel plans based on destination, duration, and budget.
 
-Currently, two official plugins are available:
+Users can also refine and modify the itinerary using natural language prompts.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- AI-generated travel itineraries
+- Day-wise travel planning
+- Budget-friendly suggestions
+- Food and activity recommendations
+- Itinerary refinement using AI
+- Clean and responsive UI
+- Full-stack application using React + Flask
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+### Frontend
+- React
+- Vite
+- Axios
+
+### Backend
+- Flask
+- Flask-CORS
+- Google Gemini API
+
+---
+
+## Project Structure
+
+```bash
+ai-travel-assistant/
+│
+├── client/         # React frontend
+├── server/         # Flask backend
+└── README.md
